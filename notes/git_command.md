@@ -131,6 +131,55 @@ git remote add origin <url>
 git remote set-url <new_url>
 ```
 
+### 7. 关于 Git tag 的常用操作：
+
+查看 tag 列表
+
+```bash
+# 查看所有 tag
+git tag
+
+# 查看所有 tag，并显示注释信息（如果有）
+git tag -n
+
+# 按字母顺序查看 tag
+git tag -l
+
+# 使用通配符过滤 tag
+git tag -l "v1.\*"
+
+# 删除单个 tag
+git tag -d <tag_name>
+
+# 删除多个 tag
+git tag -d tag1 tag2 tag3
+
+# 删除所有本地 tag
+git tag -l | xargs git tag -d
+
+# 删除单个远程 tag
+git push origin :refs/tags/<tag_name>
+
+# 或者
+git push origin --delete <tag_name>
+
+# 删除所有远程 tag
+git tag -l | xargs -n 1 git push origin --delete
+
+# 或者先删除本地，再推送
+git tag -l | xargs git tag -d
+git push origin --tags --prune
+
+# 一次性清空本地和远程所有 tag
+
+# 1. 删除所有本地 tag
+git tag -l | xargs git tag -d
+
+# 2. 删除所有远程 tag
+git ls-remote --tags origin | awk '{print $2}' | sed 's|refs/tags/||' | xargs -n 1 git push origin --delete
+
+```
+
 ### 其他命令
 
 ```
