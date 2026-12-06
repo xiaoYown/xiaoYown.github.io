@@ -31,7 +31,7 @@ killall Dock
 - SwitchHosts
 - Hoppscotch
 - Proxyman
-- Chat2DB
+- DBX
 - medis
 
 ## IDE
