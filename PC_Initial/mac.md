@@ -15,6 +15,7 @@ killall Dock
 
 ## 实用软件列表
 
+- macsfancontrol
 - Maccy
 - Snipaste
 - Clash (https://github.com/kachetong1314/ninja)
