@@ -17,18 +17,18 @@ killall Dock
 
 - Maccy
 - Snipaste
-- ClashX
+- Clash (https://github.com/kachetong1314/ninja)
 - OmniDiskSweeper
 - superwhisper
 
 ## 开发软件列表
 
-- conda
+- uv
 - git
-- docker
+- podman
 - chrome
 - SwitchHosts
-- Postman
+- Hoppscotch
 - Proxyman
 - Chat2DB
 - medis
@@ -36,14 +36,10 @@ killall Dock
 ## IDE
 
 - vscode
-- trae
-- cursor
-- xcode
-- android studio
 
 ## Ternimal
 
-- iterm2
+- cmux
 - zsh(主题: ys)
 - tabby
 - hexhub
