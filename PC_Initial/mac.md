@@ -42,5 +42,5 @@ killall Dock
 
 - cmux
 - zsh(主题: ys)
-- tabby
+- Termix
 - hexhub
