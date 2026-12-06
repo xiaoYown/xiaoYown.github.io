@@ -44,3 +44,7 @@ killall Dock
 - zsh(主题: ys)
 - Termix
 - hexhub
+
+## 外置启动盘
+
+- 稳定性方案与事故记录: [mac-external-boot-disk.md](mac-external-boot-disk.md)
