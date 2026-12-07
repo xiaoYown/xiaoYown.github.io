@@ -32,6 +32,10 @@
 
 ## 观察纪律
 
+```sh
+ls -lt /Library/Logs/DiagnosticReports/
+```
+
 - 重点看 `disk writes` 类报告和开机是否正常; `shutdown_stall` 是系统 bug 与盘无关, 忽略
 - 关机卡 → 先注销再关机 (实测有效)
 - 卡死等 2-3 分钟再断电 —— 强制关机会损坏 APFS 容器元数据
